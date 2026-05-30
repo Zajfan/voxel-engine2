@@ -1,0 +1,10 @@
+# Build output
+/build/
+/out/
+/cmake-build-*/
+
+# Compiler / tooling artefacts
+*.o
+*.obj
+compile_commands.json
+.cache/
